@@ -1,0 +1,4249 @@
+{
+  "entries": [
+    {
+      "id": "biome_meadows",
+      "type": "BIOME",
+      "name": "Луга",
+      "imageKey": "Луга.png",
+      "biomeIds": [],
+      "summary": "Луга (Meadows) — один из биомов в Valheim.",
+      "description": "Луга (Meadows) — мирный стартовый биом Вальхейма. Здесь много открытых полей, лесков и побережий, а опасности минимальны. Встречаются [[creature_boar|кабаны]], [[creature_deer|олени]], [[creature_neck|никсы]] и [[creature_greyling|грейлинги]]. На берегах можно найти [[item_flint|кремень]], а в лесу — [[item_mushroom|грибы]], [[item_raspberry|малину]] и [[item_dandelion|одуванчики]]. В этом биоме находится алтарь босса [[boss_eikthyr|Эйктюр]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_eikthyr",
+        "creature_boar",
+        "creature_deer",
+        "creature_neck",
+        "creature_greyling",
+        "poi_meadows_hut",
+        "poi_sacrificial_stones",
+        "poi_viking_grave",
+        "poi_draugr_village",
+        "poi_runestone",
+        "item_wood",
+        "item_stone",
+        "item_flint",
+        "item_fine_wood",
+        "item_mushroom",
+        "item_raspberry",
+        "item_dandelion",
+        "item_queen_bee",
+        "item_honey"
+      ]
+    },
+    {
+      "id": "biome_blackforest",
+      "type": "BIOME",
+      "name": "Черный лес",
+      "imageKey": "Черный_лес.png",
+      "biomeIds": [],
+      "summary": "Черный лес (Black Forest) — один из густонаселенных и опасных густых биомов в игре Valheim.",
+      "description": "Черный лес (Black Forest) — тёмный хвойный биом с более серьёзными угрозами, чем на Лугах. Здесь обитают [[creature_greydwarf|Грейдворфы]] и [[creature_troll|Тролли]], а в подземельях можно найти [[poi_burial_chamber|Погребальные комнаты]] и [[poi_troll_cave|Пещеры тролля]]. Босс биома — [[boss_elder|Древний]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_elder",
+        "boss_brenna",
+        "creature_greydwarf",
+        "creature_greydwarf_brute",
+        "creature_greydwarf_shaman",
+        "creature_troll",
+        "creature_skeleton",
+        "creature_ghost",
+        "creature_bear",
+        "poi_burial_chamber",
+        "poi_troll_cave",
+        "poi_bear_cave",
+        "poi_smouldering_tomb",
+        "poi_haldor",
+        "item_wood",
+        "item_core_wood",
+        "item_copper_ore",
+        "item_tin_ore",
+        "item_surtling_core",
+        "item_bone_fragments"
+      ]
+    },
+    {
+      "id": "biome_swamp",
+      "type": "BIOME",
+      "name": "Болото",
+      "imageKey": "Болото.png",
+      "biomeIds": [],
+      "summary": "Болото (Swamp) — один из мрачных и опасных биомов в игре Valheim.",
+      "description": "Болото (Swamp) — мрачный и опасный биом с постоянной влагой и ядовитыми врагами. Здесь встречаются [[creature_draugr|драугры]], [[creature_draugr_elite|элитные драугры]], [[creature_leech|пиявки]], [[creature_blob|сгустни]], [[creature_oozer|слизняки]] и [[creature_abomination|мерзости]]. Важная локация — [[poi_sunken_crypt|Затонувшие склепы]], где добывается [[item_iron_scrap|металлолом]]. Босс биома — [[boss_bonemass|Масса костей]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_bonemass",
+        "creature_draugr",
+        "creature_draugr_elite",
+        "creature_leech",
+        "creature_blob",
+        "creature_oozer",
+        "creature_surtling",
+        "creature_wraith",
+        "creature_abomination",
+        "creature_skvader",
+        "poi_sunken_crypt",
+        "poi_surtling_geyser",
+        "item_iron_scrap",
+        "item_ancient_bark",
+        "item_withered_bone"
+      ]
+    },
+    {
+      "id": "biome_mountains",
+      "type": "BIOME",
+      "name": "Гора",
+      "imageKey": "Гора.png",
+      "biomeIds": [],
+      "summary": "Гора (Mountain) — один из суровых и заснеженных биомов в игре Valheim.",
+      "description": "Гора (Mountains) — холодный заснеженный биом с крутыми склонами и суровой погодой. Здесь опасны мороз и сильные враги, включая [[creature_wolf|Волков]]. В горах можно найти [[poi_frost_cave|Ледяные пещеры]], а также залежи [[item_silver_ore|Серебряной руды]] и [[item_obsidian|Обсидиан]]. Босс биома — [[boss_moder|Матерь]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_moder",
+        "boss_geirrhafa",
+        "creature_wolf",
+        "creature_drake",
+        "creature_stone_golem",
+        "creature_fenring",
+        "creature_ulv",
+        "creature_cultist",
+        "creature_bat",
+        "poi_frost_cave",
+        "poi_howling_cavern",
+        "item_silver_ore",
+        "item_obsidian",
+        "item_dragon_egg",
+        "item_onion_seeds"
+      ]
+    },
+    {
+      "id": "biome_plains",
+      "type": "BIOME",
+      "name": "Равнины",
+      "imageKey": "Равнины.png",
+      "biomeIds": [],
+      "summary": "Равнины — это золотистые и широкие, открытые пространства с пологими холмами и редкими деревьями. Для равнин свойственно наличие многих видов скальных образований, некоторые из них природные, а некоторые возведены...",
+      "description": "Равнины (Plains) — открытый и очень опасный биом с золотистой травой. Здесь живут [[creature_fuling|фулинги]], [[creature_fuling_berserker|фулинги-берсерки]], [[creature_fuling_shaman|фулинги-шаманы]], [[creature_deathsquito|смертожалы]] и [[creature_lox|быкоящеры]]. Можно встретить [[poi_fuling_village|деревни фулингов]] и [[poi_tar_pit|дегтярные ямы]], а также собрать [[item_flax|лён]] и [[item_barley|ячмень]]. Босс биома — [[boss_yagluth|Яглут]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_yagluth",
+        "boss_zil_thungr",
+        "creature_fuling",
+        "creature_fuling_berserker",
+        "creature_fuling_shaman",
+        "creature_deathsquito",
+        "creature_lox",
+        "creature_growth",
+        "creature_twig",
+        "poi_fuling_village",
+        "poi_tar_pit",
+        "poi_sealed_tower",
+        "item_flax",
+        "item_barley",
+        "item_tar",
+        "item_cloudberries",
+        "item_black_metal_scrap"
+      ]
+    },
+    {
+      "id": "biome_mistlands",
+      "type": "BIOME",
+      "name": "Туманные земли",
+      "imageKey": "Туманные_земли.png",
+      "biomeIds": [],
+      "summary": "Туманные земли — это неровный, мрачный биом, окутанный плотным вечным туманом, который значительно ограничивает обзор. Пейзаж состоит из крутых холмов, оврагов, ущелий и плато, между которыми возвышаются гигантские...",
+      "description": "Туманные земли (Mistlands) — густой туманный биом с опасными существами, магией и древними руинами. Здесь обитают [[creature_seeker|искатели]], [[creature_seeker_soldier|искатели-солдаты]], [[creature_gjall|гьялли]] и [[creature_tick|клещи]]. Важная локация — [[poi_infested_mine|Заражённый рудник]]. Ключевой ресурс — [[item_eitr|живица]]. Босс биома — [[boss_queen|Королева]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_queen",
+        "creature_seeker",
+        "creature_seeker_soldier",
+        "creature_seeker_brood",
+        "creature_gjall",
+        "creature_tick",
+        "creature_hare",
+        "poi_infested_mine",
+        "item_eitr",
+        "item_black_marble",
+        "item_soft_tissue",
+        "item_seeker_meat",
+        "item_ysmir_mushroom",
+        "item_magecap"
+      ]
+    },
+    {
+      "id": "biome_ashlands",
+      "type": "BIOME",
+      "name": "Пепельные земли",
+      "imageKey": "Пепельные_земли.png",
+      "biomeIds": [],
+      "summary": "Пепельные земли — один из биомов Valheim.",
+      "description": "Пепельные земли (Ashlands) — вулканический биом на юге с лавой, пеплом и сильными врагами. Здесь встречаются [[creature_charred_warrior|обугленные воины]], [[creature_fallen_valkyrie|падшие валькирии]], [[creature_morgen|моргены]] и другие опасные существа. Ключевые ресурсы — [[item_ashwood|пепельная древесина]] и [[item_flametal_ore|огнеметаллическая руда]]. Босс биома — [[boss_fader|Прародитель]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_fader",
+        "creature_fallen_valkyrie",
+        "creature_charred_warrior",
+        "creature_charred_archer",
+        "creature_charred_warlock",
+        "creature_morgen",
+        "creature_bonemaw",
+        "creature_asksvin",
+        "creature_volture",
+        "creature_lava_blob",
+        "poi_putrid_hole",
+        "item_ashwood",
+        "item_flametal_ore"
+      ]
+    },
+    {
+      "id": "biome_deepnorth",
+      "type": "BIOME",
+      "name": "Дальний север",
+      "imageKey": "Дальний_север.png",
+      "biomeIds": [],
+      "summary": "Дальний север (Deep North) — последний биом в Valheim",
+      "description": "Дальний север (Deep North) — суровый заснеженный биом на крайнем севере мира. Он отделён океаном и граничит с Краем Мира. Для продвижения по биому нужна защита от [[замерзания]] (тёплая одежда/медовуха), а для строительства — расчистка снега. Вдоль берегов опасны ледяные глыбы и льдины. Здесь встречаются [[creature_seal|тюлени]], [[creature_frost_fish|северный лосось]], а также опасные существа вроде [[creature_gammeltroll|гаммельтролля]], [[creature_fallen_warrior|павшего воина]] и других обитателей севера. Главный босс — [[boss_kell|Келл Вестник Зимы]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "boss_kell",
+        "poi_morkhalla",
+        "creature_seal",
+        "creature_frost_fish",
+        "creature_greydwarf_deepnorth",
+        "creature_greydwarf_shaman_deepnorth",
+        "creature_elk",
+        "creature_barca",
+        "creature_elaking",
+        "creature_fallen_warrior",
+        "creature_gammeltroll",
+        "creature_hexen",
+        "creature_krigen",
+        "poi_winding_tunnels",
+        "item_ice",
+        "item_snowball",
+        "item_northern_pine_wood",
+        "item_lingonberry",
+        "item_curly_kale",
+        "item_oat_seeds",
+        "item_ice_core",
+        "item_glowing_larva"
+      ]
+    },
+    {
+      "id": "boss_eikthyr",
+      "type": "BOSS",
+      "name": "Эйктюр",
+      "imageKey": "Эйктюр.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Первый босс — олень с силой молний.",
+      "description": "Духовный олень Лугов. После победы можно добывать руду медной/оловянной киркой (через разблокировку).",
+      "howTo": "",
+      "stats": {
+        "Здоровье": "~500",
+        "Особенность": "Атаки молнией и рывком",
+        "HP": "500"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Эйктюра",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Твёрдый рог",
+          "amount": "1"
+        }
+      ],
+      "links": [
+        "biome_meadows"
+      ]
+    },
+    {
+      "id": "boss_elder",
+      "type": "BOSS",
+      "name": "Древний",
+      "imageKey": "Древний.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Древний страж Чёрного леса.",
+      "description": "Атакует корнями и ветками, призывает помощников. Открывает прогресс плавки.",
+      "howTo": "",
+      "stats": {
+        "Здоровье": "~2500"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Древня",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Ключ Древня",
+          "amount": "1"
+        }
+      ],
+      "links": [
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "boss_bonemass",
+      "type": "BOSS",
+      "name": "Масса костей",
+      "imageKey": "Масса_костей.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Босс Болота.",
+      "description": "Масса костей — третий босс Valheim. Обитает на [[biome_swamp|Болоте]] и призывается на алтаре с помощью [[item_withered_bone|иссохших костей]]. Бой опасен из-за яда и призыва существ.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Босс",
+        "Биом": "Болото",
+        "Опасность": "Очень высокая",
+        "HP": "5000"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Массы костей",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Ключ желаний",
+          "amount": "1"
+        }
+      ],
+      "links": [
+        "biome_swamp",
+        "item_withered_bone",
+        "poi_sunken_crypt"
+      ]
+    },
+    {
+      "id": "boss_moder",
+      "type": "BOSS",
+      "name": "Матерь",
+      "imageKey": "Матерь.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Босс Гор.",
+      "description": "Матерь — дракон-босс [[biome_mountains|Гор]]. Для призыва нужны [[item_dragon_egg|яйца дракона]]. Бой проходит в холоде, часто с воздушными атаками.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Босс",
+        "Биом": "Гора",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Матери",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Слеза дракона",
+          "amount": "несколько"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "item_dragon_egg"
+      ]
+    },
+    {
+      "id": "boss_yagluth",
+      "type": "BOSS",
+      "name": "Яглут",
+      "imageKey": "Яглут.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Босс Равнин.",
+      "description": "Яглут — скелетоподобный босс [[biome_plains|Равнин]]. Призывается на алтаре в Равнинах. Использует мощные огненные и взрывные атаки.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Босс",
+        "Биом": "Равнины",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Яглута",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Тотем Яглута",
+          "amount": "несколько"
+        }
+      ],
+      "links": [
+        "biome_plains"
+      ]
+    },
+    {
+      "id": "boss_queen",
+      "type": "BOSS",
+      "name": "Королева",
+      "imageKey": "Королева.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Босс Туманных земель.",
+      "description": "Королева — босс [[biome_mistlands|Туманных земель]]. Её логово находится в заражённой цитадели. Бой требует хорошей подготовки и защиты от яда.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Босс",
+        "Биом": "Туманные земли",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Королевы",
+          "amount": "1"
+        }
+      ],
+      "links": [
+        "biome_mistlands",
+        "poi_infested_mine"
+      ]
+    },
+    {
+      "id": "boss_fader",
+      "type": "BOSS",
+      "name": "Прародитель",
+      "imageKey": "Прародитель.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Босс Пепельных земель.",
+      "description": "Прародитель — босс [[biome_ashlands|Пепельных земель]]. Это финальная угроза вулканического региона, требующая максимальной подготовки.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Босс",
+        "Биом": "Пепельные земли",
+        "Опасность": "Очень высокая",
+        "HP": "25000"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ]
+    },
+    {
+      "id": "creature_boar",
+      "type": "CREATURE",
+      "name": "Кабан",
+      "imageKey": "Кабан.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Мирное животное Лугов, источник мяса и кожи.",
+      "description": "Кабан — дикое животное [[biome_meadows|Лугов]]. Обычно убегает при угрозе, но может атаковать, если его разозлить. Кабанов можно приручать и разводить на базе.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Низкая",
+        "Тип": "Пассивное/нейтральное",
+        "Можно приручить": "Да",
+        "HP": "10"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Кожа кабана",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Мясо кабана",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей кабана",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_meadows",
+        "item_mushroom",
+        "item_raspberry"
+      ]
+    },
+    {
+      "id": "creature_deer",
+      "type": "CREATURE",
+      "name": "Олень",
+      "imageKey": "Олень.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Пугливое животное Лугов.",
+      "description": "Олень — мирное животное, обитающее на [[biome_meadows|Лугах]] и в [[biome_blackforest|Чёрном лесу]]. При приближении игрока убегает, поэтому для охоты удобны лук и скрытность.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Нет",
+        "Тип": "Пассивное",
+        "HP": "10"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Шкура оленя",
+          "amount": "1-3"
+        },
+        {
+          "id": "",
+          "name": "Мясо оленя",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Трофей оленя",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "creature_neck",
+      "type": "CREATURE",
+      "name": "Никс",
+      "imageKey": "Никс.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Маленький ящер у воды на Лугах.",
+      "description": "Никс — небольшое существо, которое живёт у берегов на [[biome_meadows|Лугах]]. Атакует вблизи, но само по себе слабое.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Низкая",
+        "Тип": "Враждебное",
+        "HP": "5"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Хвост никса",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей никса",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_meadows"
+      ]
+    },
+    {
+      "id": "creature_greydwarf",
+      "type": "CREATURE",
+      "name": "Грейдворф",
+      "imageKey": "Грейдворф.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Самый частый враг Чёрного леса.",
+      "description": "Грейдворф — агрессивное существо [[biome_blackforest|Чёрного леса]]. Часто нападает группами и может бросать камни.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Низкая-средняя",
+        "Тип": "Враждебное",
+        "HP": "40"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_resin",
+          "name": "Смола",
+          "amount": "1"
+        },
+        {
+          "id": "item_stone",
+          "name": "Камень",
+          "amount": "иногда"
+        },
+        {
+          "id": "",
+          "name": "Глаз грейдворфа",
+          "amount": "иногда"
+        },
+        {
+          "id": "",
+          "name": "Трофей грейдворфа",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "creature_greydwarf_brute",
+        "creature_greydwarf_shaman",
+        "item_resin"
+      ]
+    },
+    {
+      "id": "creature_troll",
+      "type": "CREATURE",
+      "name": "Тролль",
+      "imageKey": "Тролль.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Огромный и опасный враг Чёрного леса.",
+      "description": "Тролль — массивный одиночный монстр [[biome_blackforest|Чёрного леса]]. Может быть с дубиной или без оружия. Силен, но уязвим к огню и хитрой тактике.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "600"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Шкура тролля",
+          "amount": "5"
+        },
+        {
+          "id": "",
+          "name": "Трофей тролля",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "poi_troll_cave"
+      ]
+    },
+    {
+      "id": "creature_draugr",
+      "type": "CREATURE",
+      "name": "Драугр",
+      "imageKey": "Драугр.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Основная нежить Болота.",
+      "description": "Драугр — опасный обитатель [[biome_swamp|Болота]]. Может использовать лук или оружие ближнего боя. Часто встречается у руин и в [[poi_sunken_crypt|Затонувших склепах]].",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Слабость": "Огонь/дух (зависит от ситуации)",
+        "HP": "100"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Потроха",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей драугра",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp",
+        "poi_sunken_crypt",
+        "creature_draugr_elite"
+      ]
+    },
+    {
+      "id": "creature_wolf",
+      "type": "CREATURE",
+      "name": "Волк",
+      "imageKey": "Волк.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Хищник заснеженных Гор.",
+      "description": "Волк — быстрый и опасный враг [[biome_mountains|Гор]]. Часто нападает стаями. Из него добываются полезные материалы для холодного биома.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "80"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Клык волка",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Шкура волка",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Мясо волка",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей волка",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "creature_fuling",
+      "type": "CREATURE",
+      "name": "Фулинг",
+      "imageKey": "Фулинг.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Основной обитатель Равнин.",
+      "description": "Фулинг — агрессивный гоблиноподобный враг [[biome_plains|Равнин]]. Обычно встречается группами, в лагерях и деревнях.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_black_metal_scrap",
+          "name": "Черный металл",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Монеты",
+          "amount": "иногда"
+        },
+        {
+          "id": "",
+          "name": "Трофей фулинга",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains",
+        "poi_fuling_village",
+        "item_black_metal_scrap"
+      ]
+    },
+    {
+      "id": "creature_deathsquito",
+      "type": "CREATURE",
+      "name": "Смертожал",
+      "imageKey": "Смертожал.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Маленький, но смертельно опасный.",
+      "description": "Смертожал — небольшое летающее существо [[biome_plains|Равнин]]. Наносит очень высокий урон уколом, поэтому опасен даже для опытных игроков.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное",
+        "HP": "10"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Игла смертожала",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей смертожала",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains"
+      ]
+    },
+    {
+      "id": "poi_meadows_hut",
+      "type": "POI",
+      "name": "Заброшенная хижина",
+      "imageKey": "Заброшенная_хижина.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Разрушенная хижина с простой добычей.",
+      "description": "Заброшенная хижина — небольшая постройка на [[biome_meadows|Лугах]]. Внутри можно найти базовую добычу и иногда улей или сундук.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Точка интереса",
+        "Опасность": "Низкая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows"
+      ]
+    },
+    {
+      "id": "poi_burial_chamber",
+      "type": "POI",
+      "name": "Погребальные комнаты",
+      "imageKey": "Погребальные_комнаты.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Подземелье Чёрного леса с нежитью и добычей.",
+      "description": "Погребальные комнаты — данж в [[biome_blackforest|Чёрном лесу]]. Внутри встречаются [[creature_skeleton|скелеты]], [[creature_ghost|духи]] и [[creature_rancid_remains|сгнившие останки]], а также [[item_surtling_core|суртлинговые ядра]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Подземелье",
+        "Опасность": "Средняя"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_skeleton",
+        "creature_ghost",
+        "creature_rancid_remains",
+        "item_surtling_core",
+        "item_yellow_mushroom"
+      ]
+    },
+    {
+      "id": "poi_troll_cave",
+      "type": "POI",
+      "name": "Пещера тролля",
+      "imageKey": "Пещера_тролля.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Пещера тролля с добычей.",
+      "description": "Пещера тролля — небольшая пещера в [[biome_blackforest|Чёрном лесу]]. Может быть пустой или с [[creature_troll|троллем]] внутри.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Пещера",
+        "Опасность": "Высокая (если есть тролль)"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_troll"
+      ]
+    },
+    {
+      "id": "poi_sunken_crypt",
+      "type": "POI",
+      "name": "Затонувшие склепы",
+      "imageKey": "Затонувшие_склепы.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Подземелье Болота с металлоломом.",
+      "description": "Затонувшие склепы — главный данж [[biome_swamp|Болота]]. Внутри много [[creature_draugr|драугров]], грязевых куч с [[item_iron_scrap|металлоломом]] и [[item_withered_bone|иссохшие кости]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Подземелье",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "creature_draugr",
+        "creature_draugr_elite",
+        "item_iron_scrap",
+        "item_withered_bone"
+      ]
+    },
+    {
+      "id": "poi_frost_cave",
+      "type": "POI",
+      "name": "Ледяные пещеры",
+      "imageKey": "Ледяные_пещеры.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Ледяная пещера с врагами и ресурсами.",
+      "description": "Ледяные пещеры — подземелья в [[biome_mountains|Горах]]. Внутри могут быть [[creature_ulv|ульвы]], [[creature_bat|летучие мыши]], культисты и полезные ресурсы.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Пещера",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains",
+        "creature_ulv",
+        "creature_bat",
+        "creature_cultist"
+      ]
+    },
+    {
+      "id": "poi_fuling_village",
+      "type": "POI",
+      "name": "Деревня фулингов",
+      "imageKey": "Деревня_фулингов.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Поселение фулингов.",
+      "description": "Деревня фулингов — опасная локация на [[biome_plains|Равнинах]] с [[creature_fuling|фулингами]] и посевами [[item_flax|льна]] и [[item_barley|ячменя]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Поселение",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "creature_fuling",
+        "creature_fuling_berserker",
+        "creature_fuling_shaman",
+        "item_flax",
+        "item_barley"
+      ]
+    },
+    {
+      "id": "item_copper_ore",
+      "type": "ITEM",
+      "name": "Медная руда",
+      "imageKey": "Медная_руда.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Руда для выплавки меди.",
+      "description": "Медная руда добывается из медных залежей в [[biome_blackforest|Чёрном лесу]]. После выплавки используется для бронзы и прогресса.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Руда",
+        "Где найти": "Медные залежи в Чёрном лесу"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "item_tin_ore"
+      ]
+    },
+    {
+      "id": "item_tin_ore",
+      "type": "ITEM",
+      "name": "Оловянная руда",
+      "imageKey": "Оловянная_руда.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Руда для выплавки олова.",
+      "description": "Необработанное олово. Необходимо обработать в плавильне.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Руда",
+        "Где найти": "Берега в Чёрном лесу"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "item_copper_ore"
+      ]
+    },
+    {
+      "id": "item_iron_scrap",
+      "type": "ITEM",
+      "name": "Металлолом",
+      "imageKey": "Металлолом.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Металл из грязевых куч в склепах.",
+      "description": "Металлолом добывается из грязевых куч внутри [[poi_sunken_crypt|Затонувших склепов]] на [[biome_swamp|Болоте]]. После переплавки даёт железо.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ресурс/металл",
+        "Где найти": "Затонувшие склепы"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "poi_sunken_crypt"
+      ]
+    },
+    {
+      "id": "item_silver_ore",
+      "type": "ITEM",
+      "name": "Серебряная руда",
+      "imageKey": "Серебряная_руда.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Руда серебра, скрытая в горах.",
+      "description": "Серебряная руда добывается в [[biome_mountains|Горах]], обычно под землёй. Для поиска полезен Железный кант. Нужна для серебряных предметов.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Руда",
+        "Где найти": "Горы (под землёй)"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "item_obsidian",
+      "type": "ITEM",
+      "name": "Обсидиан",
+      "imageKey": "Обсидиан.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Чёрное вулканическое стекло.",
+      "description": "Темное вулканическое стекло.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Поверхность Гор"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "item_flax",
+      "type": "ITEM",
+      "name": "Лен",
+      "imageKey": "Лен.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Растение для обработки на верстаке/прялке.",
+      "description": "Лён растёт на полях [[poi_fuling_village|деревень фулингов]] в [[biome_plains|Равнинах]]. Нужен для дальнейшей обработки и крафта.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Растение/ресурс",
+        "Где найти": "Деревни фулингов"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "poi_fuling_village"
+      ]
+    },
+    {
+      "id": "item_barley",
+      "type": "ITEM",
+      "name": "Ячмень",
+      "imageKey": "Ячмень.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Злак с полей фулингов.",
+      "description": "Ячмень растёт на полях в [[poi_fuling_village|деревнях фулингов]] на [[biome_plains|Равнинах]]. Используется для готовки и фермерства.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Растение/ресурс",
+        "Где найти": "Деревни фулингов"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "poi_fuling_village"
+      ]
+    },
+    {
+      "id": "biome_ocean",
+      "type": "BIOME",
+      "name": "Океан",
+      "imageKey": "Океан.png",
+      "biomeIds": [],
+      "summary": "Океан — открытые водные пространства, объединяющие между собой большие и малые острова. По океану лучше перемещаться на водном транспортном средстве (Плот, Карви, Длинный корабль или Драккар), так как плавание в нём...",
+      "description": "Океан (Ocean) — водный биом, соединяющий земли Вальхейма. По нему путешествуют на плотах и кораблях, встречая штормы, [[creature_serpent|морских змеев]] и редких [[poi_leviathan|левиафанов]].",
+      "howTo": "",
+      "stats": {},
+      "craft": [],
+      "drops": [],
+      "links": [
+        "creature_serpent",
+        "poi_leviathan",
+        "item_chitin",
+        "biome_meadows",
+        "biome_blackforest",
+        "biome_plains"
+      ]
+    },
+    {
+      "id": "boss_kell",
+      "type": "BOSS",
+      "name": "Келл Вестник Зимы",
+      "imageKey": "Келл_Вестник_Зимы.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Босс Дальнего Севера (FrozenKing).",
+      "description": "Келл Вестник Зимы — главный босс [[biome_deepnorth|Дальнего Севера]]. В игровых данных присутствуют фазы/варианты (FrozenKing p2/p3): HP 7000 / 30000. Бой проходит в экстремальном холоде.",
+      "howTo": "",
+      "stats": {
+        "HP": "7000 / 30000 (фазы)",
+        "Тип": "Босс",
+        "Биом": "Дальний север",
+        "Опасность": "Очень высокая",
+        "Резисты/слабости": "Дробящий: иммунитет, Рубящий: иммунитет, Колющий: иммунитет, Огонь: иммунитет, Мороз: иммунитет, Молния: иммунитет, Яд: иммунитет, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_greydwarf_brute",
+      "type": "CREATURE",
+      "name": "Грейдворф-дикарь",
+      "imageKey": "Грейдворф-дикарь.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Сильный грейдворф Чёрного леса.",
+      "description": "Грейдворф-дикарь — крупный и опасный вариант [[creature_greydwarf|грейдворфа]]. Наносит сильные удары в ближнем бою и часто появляется с группой.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_resin",
+          "name": "Смола",
+          "amount": "1-2"
+        },
+        {
+          "id": "item_stone",
+          "name": "Камень",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Древесина древняя",
+          "amount": "иногда"
+        },
+        {
+          "id": "",
+          "name": "Трофей грейдворфа-дикаря",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "creature_greydwarf"
+      ]
+    },
+    {
+      "id": "creature_greydwarf_shaman",
+      "type": "CREATURE",
+      "name": "Грейдворф-шаман",
+      "imageKey": "Грейдворф-шаман.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Поддержка грейдворфов: лечит и травит.",
+      "description": "Грейдворф-шаман — опасный враг [[biome_blackforest|Чёрного леса]]. Лечит союзников и использует ядовитую атаку.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Атака": "Яд/лечение"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_resin",
+          "name": "Смола",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Глаз грейдворфа",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей грейдворфа-шамана",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "creature_greydwarf"
+      ]
+    },
+    {
+      "id": "creature_skeleton",
+      "type": "CREATURE",
+      "name": "Скелет",
+      "imageKey": "Скелет.png",
+      "biomeIds": [
+        "biome_blackforest",
+        "biome_swamp"
+      ],
+      "summary": "Нежить с мечом или луком.",
+      "description": "Скелет — оживший воин, встречающийся в [[poi_burial_chamber|Погребальных комнатах]] и у руин. Уязвим к дробящему урону.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Слабость": "Дробящий урон",
+        "HP": "40"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_bone_fragments",
+          "name": "Костяной фрагмент",
+          "amount": "1-3"
+        },
+        {
+          "id": "",
+          "name": "Трофей скелета",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "biome_swamp",
+        "poi_burial_chamber",
+        "item_bone_fragments"
+      ]
+    },
+    {
+      "id": "creature_rancid_remains",
+      "type": "CREATURE",
+      "name": "Сгнившие останки",
+      "imageKey": "Сгнившие_останки.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Ядовитый скелет из Погребальных комнат.",
+      "description": "Сгнившие останки — усиленная нежить в [[poi_burial_chamber|Погребальных комнатах]] Чёрного леса. Опасны ядовитой атакой.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя-высокая",
+        "Тип": "Враждебное",
+        "Атака": "Яд"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_bone_fragments",
+          "name": "Костяной фрагмент",
+          "amount": "2-3"
+        },
+        {
+          "id": "",
+          "name": "Трофей сгнивших останков",
+          "amount": "10%"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "poi_burial_chamber",
+        "item_bone_fragments"
+      ]
+    },
+    {
+      "id": "creature_ghost",
+      "type": "CREATURE",
+      "name": "Дух",
+      "imageKey": "Дух.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Призрачная нежить из подземелий.",
+      "description": "Дух — бестелесный враг в [[poi_burial_chamber|Погребальных комнатах]]. Сопротивляется физическому урону, поэтому бой может быть неудобным в ранней игре.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Особенность": "Сопротивление физ. урону",
+        "HP": "60"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "poi_burial_chamber"
+      ]
+    },
+    {
+      "id": "creature_bear",
+      "type": "CREATURE",
+      "name": "Медведь",
+      "imageKey": "Медведь.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Сильный хищник Чёрного леса.",
+      "description": "Медведь — опасный зверь [[biome_blackforest|Чёрного леса]]. Быстро атакует и наносит большой урон. Может встречаться в берлогах.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Мясо медведя",
+          "amount": "1+"
+        },
+        {
+          "id": "",
+          "name": "Шкура медведя",
+          "amount": "1+"
+        },
+        {
+          "id": "",
+          "name": "Трофей медведя",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "poi_bear_cave"
+      ]
+    },
+    {
+      "id": "boss_brenna",
+      "type": "BOSS",
+      "name": "Бренна",
+      "imageKey": "Бренна.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Мини-босс Чёрного леса (Тлеющая гробница).",
+      "description": "Бренна — огненный скелет-мини-босс, связанный с Тлеющей гробницей. Бой требует защиты от огня и хорошего оружия.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Мини-босс",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей Бренны",
+          "amount": "1"
+        }
+      ],
+      "links": [
+        "biome_blackforest",
+        "poi_smouldering_tomb"
+      ]
+    },
+    {
+      "id": "poi_haldor",
+      "type": "POI",
+      "name": "Хальдор",
+      "imageKey": "Хальдор.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Торговец в Чёрном лесу.",
+      "description": "Хальдор — дружественный торговец (дверг), которого можно найти в [[biome_blackforest|Чёрном лесу]]. Продаёт редкие товары за монеты.",
+      "howTo": "",
+      "stats": {
+        "Тип": "NPC/торговец"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "poi_bear_cave",
+      "type": "POI",
+      "name": "Медвежья берлога",
+      "imageKey": "Медвежья_берлога.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Берлога с медведем.",
+      "description": "Медвежья берлога — пещера в [[biome_blackforest|Чёрном лесу]], где обитает [[creature_bear|медведь]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Пещера",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_bear"
+      ]
+    },
+    {
+      "id": "poi_smouldering_tomb",
+      "type": "POI",
+      "name": "Тлеющая гробница",
+      "imageKey": "Тлеющая_гробница.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Огненное подземелье с мини-боссом Бренной.",
+      "description": "Тлеющая гробница — подземелье в [[biome_blackforest|Чёрном лесу]], связанное с огненной нежитью и мини-боссом [[boss_brenna|Бренна]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Подземелье",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "boss_brenna"
+      ]
+    },
+    {
+      "id": "poi_greydwarf_nest",
+      "type": "POI",
+      "name": "Гнездо Грейдворфов",
+      "imageKey": "Гнездо_грейдворфов.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Источник появления грейдворфов.",
+      "description": "Гнездо грейдворфов — объект на поверхности [[biome_blackforest|Чёрного леса]], который периодически спавнит грейдворфов, пока не разрушено.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Точка интереса",
+        "Опасность": "Средняя"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_greydwarf",
+        "creature_greydwarf_brute",
+        "creature_greydwarf_shaman"
+      ]
+    },
+    {
+      "id": "item_wood",
+      "type": "ITEM",
+      "name": "Древесина",
+      "imageKey": "Древесина.png",
+      "biomeIds": [
+        "biome_blackforest",
+        "biome_meadows"
+      ],
+      "summary": "Базовый материал для строительства и крафта.",
+      "description": "Древесина — один из основных ресурсов Valheim. Добывается при рубке деревьев и кустов. Используется для строительства, костров и многих ранних предметов.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Деревья, кусты"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_core_wood",
+      "type": "ITEM",
+      "name": "Цельная древесина",
+      "imageKey": "Цельная_древесина.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Прочная древесина из сосен.",
+      "description": "Идеально подходит для строительства срубов.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Сосны Чёрного леса"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_stone",
+      "type": "ITEM",
+      "name": "Камень",
+      "imageKey": "Камень.png",
+      "biomeIds": [
+        "biome_blackforest",
+        "biome_meadows"
+      ],
+      "summary": "Базовый материал, лежащий на земле и в камнях.",
+      "description": "Камень — распространённый ресурс, который можно подобрать с земли или добыть из валунов. Нужен для инструментов, костра и построек.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Поверхность, валуны"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_resin",
+      "type": "ITEM",
+      "name": "Смола",
+      "imageKey": "Смола.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Смолистый материал от грейдворфов.",
+      "description": "Липкая древесная смола, хороша для изоляции. Горит медленно и долго.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Грейдворфы, птичьи гнёзда"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_greydwarf"
+      ]
+    },
+    {
+      "id": "item_yellow_mushroom",
+      "type": "ITEM",
+      "name": "Желтый гриб",
+      "imageKey": "Желтый_гриб.png",
+      "biomeIds": [
+        "biome_blackforest",
+        "biome_swamp"
+      ],
+      "summary": "Ярко светящийся гриб.",
+      "description": "Жёлтый гриб часто растёт в [[poi_burial_chamber|Погребальных комнатах]] и других тёмных местах. Используется в еде и зельях.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Еда/материал",
+        "Где найти": "Погребальные комнаты, подземелья"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "poi_burial_chamber",
+        "biome_swamp"
+      ]
+    },
+    {
+      "id": "item_blueberries",
+      "type": "ITEM",
+      "name": "Черника",
+      "imageKey": "Черника.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Маленькие вкусные ягодки.",
+      "description": "Маленькие вкусные ягодки.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Чёрный лес"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_thistle",
+      "type": "ITEM",
+      "name": "Чертополох",
+      "imageKey": "Чертополох.png",
+      "biomeIds": [
+        "biome_blackforest",
+        "biome_swamp"
+      ],
+      "summary": "Редкое светящееся растение.",
+      "description": "Красивый, но колючий.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Растение",
+        "Где найти": "Чёрный лес, Болото"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "biome_swamp"
+      ]
+    },
+    {
+      "id": "item_carrot_seeds",
+      "type": "ITEM",
+      "name": "Семена моркови",
+      "imageKey": "Семена_моркови.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Посадите их, если любите морковь...",
+      "description": "Посадите их, если любите морковь...",
+      "howTo": "",
+      "stats": {
+        "Тип": "Семена",
+        "Где найти": "Чёрный лес"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_surtling_core",
+      "type": "ITEM",
+      "name": "Ядро суртлинга",
+      "imageKey": "Суртлинговое_ядро.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Ключевой ресурс для порталов и плавки.",
+      "description": "Суртлинговое ядро находится в [[poi_burial_chamber|Погребальных комнатах]] и у суртлингов. Важно для прогресса (портал, плавильня, углежог).",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Погребальные комнаты, суртлинги"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "poi_burial_chamber"
+      ]
+    },
+    {
+      "id": "item_bone_fragments",
+      "type": "ITEM",
+      "name": "Обломки костей",
+      "imageKey": "Костяной_фрагмент.png",
+      "biomeIds": [
+        "biome_blackforest"
+      ],
+      "summary": "Материал из скелетов.",
+      "description": "Куча раздробленных костей.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Скелеты, подземелья"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_blackforest",
+        "creature_skeleton"
+      ]
+    },
+    {
+      "id": "poi_runestone",
+      "type": "POI",
+      "name": "Рунный камень",
+      "imageKey": "Рунный_камень.png",
+      "biomeIds": [
+        "biome_meadows",
+        "biome_blackforest"
+      ],
+      "summary": "Камень с подсказками о мире и боссах.",
+      "description": "Рунный камень — объект с рунической надписью. Такие камни дают подсказки о местах призыва боссов и событиях мира.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Лор/подсказка"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest"
+      ]
+    },
+    {
+      "id": "item_flint",
+      "type": "ITEM",
+      "name": "Кремень",
+      "imageKey": "Кремень.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Материал для ранних инструментов у воды.",
+      "description": "Кремень можно найти на берегах рек и моря в [[biome_meadows|Лугах]]. Использовался для ранних инструментов и оружия (крафтовые предметы в справочнике не показываются).",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Побережья Лугов"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_feathers",
+      "type": "ITEM",
+      "name": "Перья",
+      "imageKey": "Перья.png",
+      "biomeIds": [
+        "biome_meadows",
+        "biome_blackforest"
+      ],
+      "summary": "Материал для стрел, падает с птиц.",
+      "description": "Кучка перьев.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Птицы"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_dandelion",
+      "type": "ITEM",
+      "name": "Одуванчик",
+      "imageKey": "Одуванчик.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Растение Лугов для зелий.",
+      "description": "Просто одуванчик.",
+      "stats": {
+        "Тип": "Растение",
+        "Где найти": "Луга"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_mushroom",
+      "type": "ITEM",
+      "name": "Гриб",
+      "imageKey": "Гриб.png",
+      "biomeIds": [
+        "biome_meadows",
+        "biome_blackforest",
+        "biome_swamp"
+      ],
+      "summary": "Базовая еда, встречается в лесах.",
+      "description": "Гриб — простой съедобный ресурс. Встречается на [[biome_meadows|Лугах]], в [[biome_blackforest|Чёрном лесу]] и других биомах.",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Леса, Луга"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "biome_blackforest",
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_raspberry",
+      "type": "ITEM",
+      "name": "Малина",
+      "imageKey": "Малина.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Сладкая и вкусная.",
+      "description": "Сладкая и вкусная.",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Кусты на Лугах"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "creature_boar"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_queen_bee",
+      "type": "ITEM",
+      "name": "Пчелиная матка",
+      "imageKey": "Пчелиная_матка.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Редкая находка из дикого улья.",
+      "description": "Королева пчел!",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Дикие ульи на Лугах"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "item_honey"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_honey",
+      "type": "ITEM",
+      "name": "Мед",
+      "imageKey": "Мед.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Еда и ингредиент из улья.",
+      "description": "Сладкий и вкусный.",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Улей (после установки матки)"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows",
+        "item_queen_bee"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_fine_wood",
+      "type": "ITEM",
+      "name": "Качественная древесина",
+      "imageKey": "Качественная_древесина.png",
+      "biomeIds": [
+        "biome_meadows"
+      ],
+      "summary": "Качественная древесина из берёз и дубов.",
+      "description": "Качественная древесина добывается из берёз и дубов, которые встречаются на [[biome_meadows|Лугах]]. Нужна для более продвинутых построек и рецептов.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Берёзы и дубы"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_meadows"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_drake",
+      "type": "CREATURE",
+      "name": "Дракон",
+      "imageKey": "Дракон.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Ледяной дракон Гор.",
+      "description": "Дракон — летающий враг [[biome_mountains|Гор]], атакующий ледяными снарядами. Обычно встречается группами.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Средняя-высокая",
+        "Тип": "Враждебное",
+        "Атака": "Лёд",
+        "HP": "100"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Замороженная железа",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Трофей дрейка",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "boss_moder"
+      ]
+    },
+    {
+      "id": "creature_stone_golem",
+      "type": "CREATURE",
+      "name": "Каменный голем",
+      "imageKey": "Каменный_голем.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Каменный страж гор.",
+      "description": "Каменный голем — очень прочный враг [[biome_mountains|Гор]]. Опасен в ближнем бою, но медлителен и предсказуем.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Особенность": "Высокая броня"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Кристалл",
+          "amount": "3-5"
+        },
+        {
+          "id": "item_stone",
+          "name": "Камень",
+          "amount": "несколько"
+        },
+        {
+          "id": "",
+          "name": "Трофей каменного голема",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "item_stone"
+      ]
+    },
+    {
+      "id": "creature_fenring",
+      "type": "CREATURE",
+      "name": "Фенринг",
+      "imageKey": "Фенринг.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Ночной оборотень Гор.",
+      "description": "Фенринг — опасный звероподобный враг, появляющийся в [[biome_mountains|Горах]], чаще ночью.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "300"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Клык фенринга",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Шкура волка",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Трофей фенринга",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "creature_ulv",
+      "type": "CREATURE",
+      "name": "Ульв",
+      "imageKey": "Ульв.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Враждебный волк в пещерах и лагерях.",
+      "description": "Ульв — агрессивный волкоподобный враг в горных пещерах и лагерях культистов.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "50"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Клык ульва",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей ульва",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "poi_frost_cave",
+        "poi_howling_cavern"
+      ]
+    },
+    {
+      "id": "creature_cultist",
+      "type": "CREATURE",
+      "name": "Культист",
+      "imageKey": "Культист.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Огненный культист в горах.",
+      "description": "Культист — человекоподобный враг в [[biome_mountains|Горах]]. Использует огненные атаки и часто встречается в пещерах.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Атака": "Огонь"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей культиста",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "poi_howling_cavern"
+      ]
+    },
+    {
+      "id": "creature_bat",
+      "type": "CREATURE",
+      "name": "Летучая мышь",
+      "imageKey": "Летучая_мышь.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Мелкий враг ледяных пещер.",
+      "description": "Летучая мышь живёт в [[poi_frost_cave|Ледяных пещерах]] и атакует стаями.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Низкая-средняя",
+        "Тип": "Враждебное",
+        "HP": "10"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Кожа летучей мыши",
+          "amount": "иногда"
+        }
+      ],
+      "links": [
+        "biome_mountains",
+        "poi_frost_cave"
+      ]
+    },
+    {
+      "id": "boss_geirrhafa",
+      "type": "BOSS",
+      "name": "Гейрафа",
+      "imageKey": "Гейрафа.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Мини-босс Гор.",
+      "description": "Гейрафа — мини-босс, связанный с горными регионами/пещерами. Встреча опасна, требует подготовки к холоду и ближнему бою.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Мини-босс",
+        "Биом": "Гора",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "poi_howling_cavern",
+      "type": "POI",
+      "name": "Жуткая пещера",
+      "imageKey": "Жуткая_пещера.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Пещера с ульвами и культистами.",
+      "description": "Жуткая пещера — опасная горная пещера. Внутри часто встречаются [[creature_ulv|ульвы]] и [[creature_cultist|культисты]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Пещера",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains",
+        "creature_ulv",
+        "creature_cultist"
+      ]
+    },
+    {
+      "id": "item_dragon_egg",
+      "type": "ITEM",
+      "name": "Яйцо дракона",
+      "imageKey": "Яйцо_дракона.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Тяжёлый предмет для призыва Матери.",
+      "description": "Яйцо дракона находится в гнёздах драконов в [[biome_mountains|Горах]]. Используется для призыва босса [[boss_moder|Матерь]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Предмет призыва",
+        "Где найти": "Гнёзда драконов в Горах",
+        "Вес": "Очень тяжёлое"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains",
+        "boss_moder"
+      ]
+    },
+    {
+      "id": "item_onion_seeds",
+      "type": "ITEM",
+      "name": "Семена лука",
+      "imageKey": "Семена_лука.png",
+      "biomeIds": [
+        "biome_mountains"
+      ],
+      "summary": "Семена лука для фермы.",
+      "description": "Семена лука можно найти в [[biome_mountains|Горах]] (в сундуках/разрушенных строениях). Используются для выращивания лука.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Семена",
+        "Где найти": "Горы (строения/сундуки)"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mountains"
+      ]
+    },
+    {
+      "id": "creature_serpent",
+      "type": "CREATURE",
+      "name": "Змей",
+      "imageKey": "Змей.png",
+      "biomeIds": [
+        "biome_ocean"
+      ],
+      "summary": "Опасный морской змей.",
+      "description": "Змей — крупный морской противник [[biome_ocean|Океана]]. Нападает на корабли и игроков, особенно во время шторма или ночью.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "400"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Мясо змея",
+          "amount": "6-7"
+        },
+        {
+          "id": "",
+          "name": "Чешуя змея",
+          "amount": "8-10"
+        },
+        {
+          "id": "",
+          "name": "Трофей змея",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_ocean",
+        "poi_leviathan",
+        "item_chitin"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_leviathan",
+      "type": "POI",
+      "name": "Левиафан",
+      "imageKey": "Левиафан.png",
+      "biomeIds": [
+        "biome_ocean"
+      ],
+      "summary": "Редкий морской гигант-остров.",
+      "description": "Левиафан выглядит как небольшой остров в [[biome_ocean|Океане]]. На его спине растут бездны, из которых добывается [[item_chitin|хитин]]. Если добывать слишком долго, левиафан погрузится под воду.",
+      "stats": {
+        "Тип": "Редкая точка/существо",
+        "Опасность": "Низкая (само событие)"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_chitin",
+          "name": "Хитин",
+          "amount": "несколько"
+        }
+      ],
+      "links": [
+        "biome_ocean",
+        "item_chitin"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_chitin",
+      "type": "ITEM",
+      "name": "Хитин",
+      "imageKey": "Хитин.png",
+      "biomeIds": [
+        "biome_ocean"
+      ],
+      "summary": "Материал с панциря левиафана.",
+      "description": "Хитин добывается с бездн на спине [[poi_leviathan|левиафана]] в [[biome_ocean|Океане]]. Используется для специальных предметов.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Левиафан в океане"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ocean",
+        "poi_leviathan"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_draugr_elite",
+      "type": "CREATURE",
+      "name": "Элитный драугр",
+      "imageKey": "Элитный_драугр.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Усиленный драугр.",
+      "description": "Элитный драугр — более сильная версия [[creature_draugr|драугра]]. Встречается в [[biome_swamp|Болоте]] и особенно в [[poi_sunken_crypt|Затонувших склепах]].",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Потроха",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Трофей элитного драугра",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp",
+        "creature_draugr",
+        "poi_sunken_crypt"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_leech",
+      "type": "CREATURE",
+      "name": "Пиявка",
+      "imageKey": "Пиявка.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Ядовитая водная тварь Болота.",
+      "description": "Пиявка живёт в воде на [[biome_swamp|Болоте]] и атакует ядом. Лучше убивать издалека.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Атака": "Яд",
+        "HP": "60"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей пиявки",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_blob",
+      "type": "CREATURE",
+      "name": "Сгустень",
+      "imageKey": "Сгустень.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Ядовитая слизь.",
+      "description": "Сгустень — прыгающий враг [[biome_swamp|Болота]], наносящий ядовитый урон. Часто встречается рядом со слизняками и в подземельях.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Атака": "Яд",
+        "HP": "50"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей сгустня",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp",
+        "creature_oozer"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_oozer",
+      "type": "CREATURE",
+      "name": "Слизняк",
+      "imageKey": "Слизняк.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Большая слизь, разделяющаяся при смерти.",
+      "description": "Слизняк — усиленный слизневидный враг [[biome_swamp|Болота]]. После смерти распадается на [[creature_blob|сгустней]].",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Атака": "Яд"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "creature_blob"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_surtling",
+      "type": "CREATURE",
+      "name": "Суртлинг",
+      "imageKey": "Суртлинг.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Огненный враг у гейзеров.",
+      "description": "Суртлинг — огненный дух, часто появляющийся у [[poi_surtling_geyser|огненных гейзеров]] на [[biome_swamp|Болоте]]. Уязвим к воде.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Слабость": "Вода",
+        "HP": "20"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_surtling_core",
+          "name": "Суртлинговое ядро",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Уголь",
+          "amount": "4-5"
+        },
+        {
+          "id": "",
+          "name": "Трофей суртлинга",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp",
+        "poi_surtling_geyser",
+        "item_surtling_core"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_wraith",
+      "type": "CREATURE",
+      "name": "Призрак",
+      "imageKey": "Призрак.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Летающая нежить Болота.",
+      "description": "Призрак появляется ночью на [[biome_swamp|Болоте]]. Летает и атакует с воздуха, из него выпадает ценная [[item_chain|цепь]].",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "HP": "100"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей призрака",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_abomination",
+      "type": "CREATURE",
+      "name": "Мерзость",
+      "imageKey": "Мерзость.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Редкий корневой монстр Болота.",
+      "description": "Мерзость — очень опасный враг [[biome_swamp|Болота]], напоминающий живое дерево/корни. Хорошо горит и уязвима к огню.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное",
+        "Слабость": "Огонь",
+        "HP": "800"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Корень",
+          "amount": "5"
+        },
+        {
+          "id": "",
+          "name": "Трофей мерзости",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_skvader",
+      "type": "CREATURE",
+      "name": "Скручень",
+      "imageKey": "Скручень.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Отдельный болотный враг (Скручень).",
+      "description": "Скручень — отдельное существо [[biome_swamp|Болота]] (учтено отдельно от [[creature_abomination|мерзости]]).",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "creature_abomination"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_surtling_geyser",
+      "type": "POI",
+      "name": "Огненный гейзер",
+      "imageKey": "Огненный_гейзер.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Гейзер, где появляются суртлинги.",
+      "description": "Огненный гейзер — точка на [[biome_swamp|Болоте]], где спавнятся [[creature_surtling|суртлинги]]. Удобное место для фарма [[item_surtling_core|суртлинговых ядер]] и угля.",
+      "stats": {
+        "Тип": "Точка интереса",
+        "Опасность": "Средняя"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "creature_surtling",
+        "item_surtling_core"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_ancient_bark",
+      "type": "ITEM",
+      "name": "Древняя кора",
+      "imageKey": "Древняя_кора.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Древесный материал Болота.",
+      "description": "Древний, крепкий материал.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Древние деревья Болота"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_turnip_seeds",
+      "type": "ITEM",
+      "name": "Семена репы",
+      "imageKey": "Семена_репы.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Посадите в землю, чтобы вырастить репу, полезную для здоровья.",
+      "description": "Посадите в землю, чтобы вырастить репу, полезную для здоровья.",
+      "stats": {
+        "Тип": "Семена",
+        "Где найти": "Болото"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_withered_bone",
+      "type": "ITEM",
+      "name": "Иссохшая кость",
+      "imageKey": "Иссохшая_кость.png",
+      "biomeIds": [
+        "biome_swamp"
+      ],
+      "summary": "Предмет для призыва Массы костей.",
+      "description": "Иссохшая кость находится в [[poi_sunken_crypt|Затонувших склепах]] и используется для призыва босса [[boss_bonemass|Масса костей]].",
+      "stats": {
+        "Тип": "Предмет призыва",
+        "Где найти": "Затонувшие склепы"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_swamp",
+        "boss_bonemass",
+        "poi_sunken_crypt"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_fuling_berserker",
+      "type": "CREATURE",
+      "name": "Фулинг-берсерк",
+      "imageKey": "Фулинг-берсерк.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Сильный фулинг с большой дубиной.",
+      "description": "Фулинг-берсерк — крупный и очень опасный вариант [[creature_fuling|фулинга]] на [[biome_plains|Равнинах]]. Наносит мощные удары и может отбросить игрока.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_black_metal_scrap",
+          "name": "Черный металл",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Монеты",
+          "amount": "иногда"
+        },
+        {
+          "id": "",
+          "name": "Трофей фулинга-берсерка",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains",
+        "creature_fuling"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_fuling_shaman",
+      "type": "CREATURE",
+      "name": "Фулинг-шаман",
+      "imageKey": "Фулинг-шаман.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Шаман фулингов с магией.",
+      "description": "Фулинг-шаман поддерживает союзников щитом и атакует огнём. Встречается в [[poi_fuling_village|деревнях фулингов]] и лагерях.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Атака": "Огонь/поддержка"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_black_metal_scrap",
+          "name": "Черный металл",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей фулинга-шамана",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains",
+        "creature_fuling",
+        "poi_fuling_village"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_lox",
+      "type": "CREATURE",
+      "name": "Быкоящер",
+      "imageKey": "Быкоящер.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Крупное стадное животное Равнин.",
+      "description": "Быкоящер — мощное существо [[biome_plains|Равнин]]. Может быть агрессивным при угрозе, но его также можно приручать.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Нейтральное/враждебное",
+        "Можно приручить": "Да",
+        "HP": "1000"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Трофей быкоящера",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_growth",
+      "type": "CREATURE",
+      "name": "Гнилолап",
+      "imageKey": "Гнилолап.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Существо из дегтярных ям.",
+      "description": "Гнилолап — слизневидный враг, который обитает вокруг [[poi_tar_pit|дегтярных ям]] на [[biome_plains|Равнинах]].",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "item_tar",
+          "name": "Дёготь",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Трофей гнилолапа",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_plains",
+        "poi_tar_pit",
+        "item_tar"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_twig",
+      "type": "CREATURE",
+      "name": "Поросль",
+      "imageKey": "Поросль.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Мелкое отдельное существо Равнин.",
+      "description": "Поросль — небольшое существо [[biome_plains|Равнин]]. Учитывается отдельно от [[creature_growth|гнилолапа]].",
+      "stats": {
+        "Опасность": "Низкая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "creature_growth"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "boss_zil_thungr",
+      "type": "BOSS",
+      "name": "Зил и Тангр",
+      "imageKey": "Зил_и_Тангр.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Парный мини-босс Равнин.",
+      "description": "Зил и Тангр — сильная парная встреча на [[biome_plains|Равнинах]], связанная с запечатанной башней.",
+      "stats": {
+        "Тип": "Мини-босс",
+        "Биом": "Равнины",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "poi_sealed_tower"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_tar_pit",
+      "type": "POI",
+      "name": "Дегтярная яма",
+      "imageKey": "Дегтярная_яма.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Яма с дёгтем и гнилолапами.",
+      "description": "Дегтярная яма — опасная точка на [[biome_plains|Равнинах]]. Здесь можно добыть [[item_tar|дёготь]], но рядом обитают [[creature_growth|гнилолапы]].",
+      "stats": {
+        "Тип": "Точка интереса",
+        "Опасность": "Средняя"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "creature_growth",
+        "item_tar"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_sealed_tower",
+      "type": "POI",
+      "name": "Запечатанная башня",
+      "imageKey": "Запечатанная_башня.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Башня в Равнинах.",
+      "description": "Запечатанная башня — структура на [[biome_plains|Равнинах]], связанная с опасными противниками.",
+      "stats": {
+        "Тип": "Точка интереса",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "boss_zil_thungr"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_tar",
+      "type": "ITEM",
+      "name": "Деготь",
+      "imageKey": "Деготь.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Смолистый ресурс из дегтярных ям.",
+      "description": "Дёготь добывается из нарывов в [[poi_tar_pit|дегтярных ямах]] на [[biome_plains|Равнинах]]. Используется для строительства и крафта.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Дегтярные ямы"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "poi_tar_pit",
+        "creature_growth"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_cloudberries",
+      "type": "ITEM",
+      "name": "Морошка",
+      "imageKey": "Морошка.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Золото леса",
+      "description": "Золото леса",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Равнины"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_black_metal_scrap",
+      "type": "ITEM",
+      "name": "Черный металл",
+      "imageKey": "Черный_металл.png",
+      "biomeIds": [
+        "biome_plains"
+      ],
+      "summary": "Металл, выпадающий с фулингов.",
+      "description": "Чёрный металл выпадает из [[creature_fuling|фулингов]], [[creature_fuling_berserker|фулингов-берсерков]] и [[creature_fuling_shaman|шаманов]]. Используется после переплавки.",
+      "stats": {
+        "Тип": "Металл/ресурс",
+        "Где найти": "Фулинги"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_plains",
+        "creature_fuling"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_seeker",
+      "type": "CREATURE",
+      "name": "Искатель",
+      "imageKey": "Искатель.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Основной враг Туманных земель.",
+      "description": "Искатель — агрессивное насекомоподобное существо [[biome_mistlands|Туманных земель]]. Атакует быстро и опасно, особенно в группе.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "HP": "200"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Панцирь искателя",
+          "amount": "1-2"
+        },
+        {
+          "id": "",
+          "name": "Мясо искателя",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей искателя",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mistlands",
+        "creature_seeker_soldier",
+        "creature_seeker_brood"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_seeker_soldier",
+      "type": "CREATURE",
+      "name": "Искатель-солдат",
+      "imageKey": "Искатель-солдат.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Усиленный искатель с прочным панцирем.",
+      "description": "Искатель-солдат — крупный и очень опасный вариант искателя в [[biome_mistlands|Туманных землях]]. У него крепкий панцирь и мощные атаки.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Панцирь искателя",
+          "amount": "2-3"
+        },
+        {
+          "id": "",
+          "name": "Мясо искателя",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Мандибула искателя-солдата",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей искателя-солдата",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mistlands",
+        "creature_seeker"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_seeker_brood",
+      "type": "CREATURE",
+      "name": "Выводок искателя",
+      "imageKey": "Выводок_искателя.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Мелкий выводок искателей.",
+      "description": "Выводок искателя — маленькие и быстрые существа, которые появляются из яиц и атакуют группами.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands",
+        "creature_seeker"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_gjall",
+      "type": "CREATURE",
+      "name": "Гьялль",
+      "imageKey": "Гьялль.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Летающий гигант Туманных земель.",
+      "description": "Гьялль — очень опасное летающее существо [[biome_mistlands|Туманных земель]]. Атакует огнём и может сбрасывать клещей.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное",
+        "Атака": "Огонь",
+        "HP": "1500"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Желчный мешок",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Трофей гьялля",
+          "amount": "редко"
+        }
+      ],
+      "links": [
+        "biome_mistlands",
+        "creature_tick"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_tick",
+      "type": "CREATURE",
+      "name": "Клещ",
+      "imageKey": "Клещ.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Паразит Туманных земель.",
+      "description": "Клещ — мелкий враг, который прыгает и присасывается к игроку. Часто встречается в [[poi_infested_mine|Заражённых рудниках]] и рядом с гьяллями.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "HP": "50"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Кровь клеща",
+          "amount": "иногда"
+        }
+      ],
+      "links": [
+        "biome_mistlands",
+        "poi_infested_mine",
+        "creature_gjall"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_hare",
+      "type": "CREATURE",
+      "name": "Заяц",
+      "imageKey": "Заяц.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Мирное животное Туманных земель.",
+      "description": "Заяц — пугливое существо [[biome_mistlands|Туманных земель]]. Охота на него даёт мясо и чешуйчатую шкуру.",
+      "stats": {
+        "Опасность": "Нет",
+        "Тип": "Пассивное",
+        "HP": "10"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Мясо зайца",
+          "amount": "1"
+        },
+        {
+          "id": "",
+          "name": "Чешуйчатая шкура",
+          "amount": "1-2"
+        }
+      ],
+      "links": [
+        "biome_mistlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_infested_mine",
+      "type": "POI",
+      "name": "Зараженный рудник",
+      "imageKey": "Зараженный_рудник.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Опасный данж Туманных земель.",
+      "description": "Заражённый рудник — подземелье в [[biome_mistlands|Туманных землях]], где можно найти [[item_black_marble|чёрный мрамор]], [[item_soft_tissue|мягкую ткань]] и ядра искателей, но внутри много [[creature_seeker|искателей]] и [[creature_tick|клещей]].",
+      "stats": {
+        "Тип": "Подземелье",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands",
+        "creature_seeker",
+        "creature_tick",
+        "item_black_marble",
+        "item_soft_tissue"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_eitr",
+      "type": "ITEM",
+      "name": "Живица",
+      "imageKey": "Живица.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Магический ресурс Туманных земель.",
+      "description": "Живица — ценный ресурс [[biome_mistlands|Туманных земель]], добываемый из корней Иггдрасиля. Нужна для магического прогресса.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Корни Иггдрасиля в Туманных землях"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_black_marble",
+      "type": "ITEM",
+      "name": "Черный мрамор",
+      "imageKey": "Черный_мрамор.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Строительный материал Туманных земель.",
+      "description": "Блок твердого камня, прошитый меняющимися цветами.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Каменоломни/руины Туманных земель"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands",
+        "poi_infested_mine"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_soft_tissue",
+      "type": "ITEM",
+      "name": "Мягкая ткань",
+      "imageKey": "Мягкая_ткань.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Органический материал из руин.",
+      "description": "Древние воспоминания до сих пор таятся в них.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Черепа/руины Туманных земель"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_ysmir_mushroom",
+      "type": "ITEM",
+      "name": "Гриб Йотунов",
+      "imageKey": "Гриб_Йотунов.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Гриб Туманных земель.",
+      "description": "Наполненные магией, эти золотые шары пузырятся из-под земли, где упали йотуны.",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Туманные земли"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_magecap",
+      "type": "ITEM",
+      "name": "Волшебный гриб",
+      "imageKey": "Волшебный_гриб.png",
+      "biomeIds": [
+        "biome_mistlands"
+      ],
+      "summary": "Магический гриб Туманных земель.",
+      "description": "Нежные голубые магические шляпки потрескивают, словно нервные окончания, полные волшебной жизненной силы.",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Туманные земли"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_mistlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_fallen_valkyrie",
+      "type": "CREATURE",
+      "name": "Падшая валькирия",
+      "imageKey": "Падшая_валькирия.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Летающий враг Пепельных земель.",
+      "description": "Падшая валькирия — опасный воздушный противник в [[biome_ashlands|Пепельных землях]]. Атакует с воздуха и требует хорошей дальнобойной защиты.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_charred_warrior",
+      "type": "CREATURE",
+      "name": "Обугленный воин",
+      "imageKey": "Обугленный_воин.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Обугленный воин Пепельных земель.",
+      "description": "Обугленный воин — базовый враждебный моб [[biome_ashlands|Пепельных земель]]. Встречается в группах и у укреплений.",
+      "stats": {
+        "Опасность": "Средняя-высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_charred_archer",
+      "type": "CREATURE",
+      "name": "Обугленный лучник",
+      "imageKey": "Обугленный_лучник.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Дальнобойный обугленный враг.",
+      "description": "Обугленный лучник атакует издалека в [[biome_ashlands|Пепельных землях]], создавая угрозу вместе с другими обугленными.",
+      "stats": {
+        "Опасность": "Средняя-высокая",
+        "Тип": "Враждебное",
+        "HP": "200"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_charred_warlock",
+      "type": "CREATURE",
+      "name": "Обугленный чернокнижник",
+      "imageKey": "Обугленный_чернокнижник.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Магический обугленный враг.",
+      "description": "Обугленный чернокнижник использует магические атаки и усиливает опасность столкновений в [[biome_ashlands|Пепельных землях]].",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_morgen",
+      "type": "CREATURE",
+      "name": "Морген",
+      "imageKey": "Морген.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Очень опасный монстр Ашлендов.",
+      "description": "Морген — сильный враг [[biome_ashlands|Пепельных земель]], способный нанести большой урон и быстро сократить дистанцию.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное",
+        "HP": "1600"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_bonemaw",
+      "type": "CREATURE",
+      "name": "Костепасть",
+      "imageKey": "Костепасть.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Опасный монстр у берегов Ашлендов.",
+      "description": "Костепасть — огромное опасное существо у берегов [[biome_ashlands|Пепельных земель]]. Представляет угрозу при морских путешествиях.",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_asksvin",
+      "type": "CREATURE",
+      "name": "Пеплозавр",
+      "imageKey": "Пеплозавр.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Крупное существо вулканических пустошей.",
+      "description": "Пеплозавр — крупное существо [[biome_ashlands|Пепельных земель]]. Может быть очень опасным при неосторожном сближении.",
+      "stats": {
+        "Опасность": "Высокая",
+        "Тип": "Нейтральное/враждебное",
+        "HP": "800"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_volture",
+      "type": "CREATURE",
+      "name": "Стервулканник",
+      "imageKey": "Стервулканник.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Летающий хищник Ашлендов.",
+      "description": "Стервулканник — летающий враг [[biome_ashlands|Пепельных земель]], атакующий с воздуха.",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "HP": "200"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_lava_blob",
+      "type": "CREATURE",
+      "name": "Лавовый сгустень",
+      "imageKey": "Лавовый_сгустень.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Огненная слизь лавовых зон.",
+      "description": "Лавовый сгустень — огненный враг, встречающийся в лавовых зонах [[biome_ashlands|Пепельных земель]].",
+      "stats": {
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Атака": "Огонь"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "poi_putrid_hole",
+      "type": "POI",
+      "name": "Зловонная дыра",
+      "imageKey": "Зловонная_дыра.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Опасная подземная локация Ашлендов.",
+      "description": "Зловонная дыра — опасная локация в [[biome_ashlands|Пепельных землях]], где можно столкнуться с сильными противниками.",
+      "stats": {
+        "Тип": "Подземелье/точка интереса",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_ashwood",
+      "type": "ITEM",
+      "name": "Пепельная древесина",
+      "imageKey": "Пепельная_древесина.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Древесина Пепельных земель.",
+      "description": "Пепельная древесина добывается в [[biome_ashlands|Пепельных землях]] из местных деревьев. Используется как ресурс для строительства и крафта.",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Пепельные земли"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "item_flametal_ore",
+      "type": "ITEM",
+      "name": "Огнеметаллическая руда",
+      "imageKey": "Огнеметаллическая_руда.png",
+      "biomeIds": [
+        "biome_ashlands"
+      ],
+      "summary": "Редкая руда Ашлендов.",
+      "description": "Теплая руда, покрытая сетью сияющих прожилок. Необходимо обработать в плавильне.",
+      "stats": {
+        "Тип": "Руда",
+        "Где найти": "Пепельные земли"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_ashlands"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_seal",
+      "type": "CREATURE",
+      "name": "Тюлень",
+      "imageKey": "Тюлень.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Мирное животное ледяного побережья.",
+      "description": "Тюлень — пассивное существо побережий [[biome_deepnorth|Дальнего Севера]]. В игровых данных: HP 400.",
+      "stats": {
+        "HP": "400",
+        "Опасность": "Нет",
+        "Тип": "Пассивное",
+        "Биом": "Дальний север",
+        "Добыча (игровые данные)": "шкура, жир, трофей",
+        "Резисты/слабости": "Огонь: слабость, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Шкура тюленя",
+          "amount": "2-3 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Жир тюленя",
+          "amount": "2-3 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей: Тюлень",
+          "amount": "1 (10%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_frost_fish",
+      "type": "CREATURE",
+      "name": "Северный лосось",
+      "imageKey": "Северный_лосось.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Рыба холодных северных вод.",
+      "description": "Северный лосось — рыба, встречающаяся у берегов [[biome_deepnorth|Дальнего Севера]]. Полезен как источник еды при исследовании сурового севера.",
+      "stats": {
+        "Опасность": "Нет",
+        "Тип": "Пассивное",
+        "Биом": "Дальний север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ],
+      "howTo": ""
+    },
+    {
+      "id": "creature_greydwarf_deepnorth",
+      "type": "CREATURE",
+      "name": "Грейдворф (Дальний север)",
+      "imageKey": "Грейдворф_Дальний_север.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Северный вариант грейдворфа.",
+      "description": "Грейдворф (Дальний север) — морозный вариант грейдворфа, обитающий в [[biome_deepnorth|Дальнем Севере]]. Слаб к огню, но устойчив к яду и иммунен к урону духа.",
+      "howTo": "",
+      "stats": {
+        "HP": "100",
+        "Опасность": "Средняя",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север",
+        "Резисты/слабости": "Огонь: очень слаб, Яд: устойчив, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Глаз грейдворфа",
+          "amount": "1 (50%)"
+        },
+        {
+          "id": "item_wood",
+          "name": "Древесина",
+          "amount": "1 (100%)"
+        },
+        {
+          "id": "item_resin",
+          "name": "Смола",
+          "amount": "1 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Снежок",
+          "amount": "1 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Лёд",
+          "amount": "1-2 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей грейдворфа",
+          "amount": "1 (5%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth",
+        "creature_greydwarf"
+      ]
+    },
+    {
+      "id": "creature_greydwarf_shaman_deepnorth",
+      "type": "CREATURE",
+      "name": "Грейдворф-шаман (Дальний север)",
+      "imageKey": "Грейдворф-шаман_Дальний_север.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Северный шаман грейдворфов.",
+      "description": "Грейдворф-шаман (Дальний север) — морозный шаманский вариант грейдворфа в [[biome_deepnorth|Дальнем Севере]]. Поддерживает союзников и атакует на дистанции. Слаб к огню, устойчив к яду, иммунен к урону духа.",
+      "howTo": "",
+      "stats": {
+        "HP": "120",
+        "Опасность": "Средняя-высокая",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север",
+        "Резисты/слабости": "Огонь: очень слаб, Яд: устойчив, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Глаз грейдворфа",
+          "amount": "1 (50%)"
+        },
+        {
+          "id": "item_wood",
+          "name": "Древесина",
+          "amount": "1 (100%)"
+        },
+        {
+          "id": "item_resin",
+          "name": "Смола",
+          "amount": "1-2 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Тошника",
+          "amount": "1-2 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Лёд",
+          "amount": "1-2 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей грейдворфа-шамана",
+          "amount": "1 (10%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth",
+        "creature_greydwarf_shaman"
+      ]
+    },
+    {
+      "id": "creature_elk",
+      "type": "CREATURE",
+      "name": "Лось",
+      "imageKey": "Лось.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Крупное животное Дальнего Севера (лось).",
+      "description": "Лось — крупное существо [[biome_deepnorth|Дальнего Севера]]. Опасен мощными атаками копытами и рогами. В игровых данных: HP 1000.",
+      "howTo": "",
+      "stats": {
+        "HP": "1000",
+        "Опасность": "Средняя-высокая",
+        "Тип": "Нейтральное/враждебное",
+        "Биом": "Дальний север",
+        "Атаки": "Копыта (тупой 150), рога (рубящий 160), размашистый удар рогами (рубящий 145)",
+        "Добыча (игровые данные)": "мясо, шкура, сухожилие, трофей",
+        "Резисты/слабости": "Дробящий: устойчив, Рубящий: устойчив, Огонь: слабость, Мороз: устойчив, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Мясо лося",
+          "amount": "4-6 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Шкура лося",
+          "amount": "2-3 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Сухожилие лося",
+          "amount": "2-3 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей: Лось",
+          "amount": "1 (10%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_barca",
+      "type": "CREATURE",
+      "name": "Барка",
+      "imageKey": "Барка.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Опасный обитатель Дальнего Севера.",
+      "description": "Барка — враждебное существо [[biome_deepnorth|Дальнего Севера]]. В игровых данных: HP 2200. Имеет несколько силовых атак (удары/хлысты/рывки).",
+      "howTo": "",
+      "stats": {
+        "HP": "2200",
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север",
+        "Атаки": "Несколько атак (в т.ч. BackSlam/HeavyImpact/HeavySwings/SlamDrive/WhipFlurry/WhipSlam)",
+        "Добыча (игровые данные)": "замерзшая ветвь, трофей",
+        "Резисты/слабости": "Дробящий: устойчив, Рубящий: устойчив, Колющий: устойчив, Огонь: слабость, Мороз: устойчив, Молния: устойчив, Яд: иммунитет, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Замерзшая ветвь",
+          "amount": "1 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей: Барка",
+          "amount": "1 (10%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_elaking",
+      "type": "CREATURE",
+      "name": "Элакинг",
+      "imageKey": "Элакинг.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Опасный обитатель ледяного севера.",
+      "description": "Элакинг — враждебный обитатель [[biome_deepnorth|Дальнего Севера]]. В игровых данных: HP 350.",
+      "howTo": "",
+      "stats": {
+        "HP": "350",
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север",
+        "Атаки": "Когти (тупой 40 + рубящий 100), прыжок (тупой 75 + рубящий 30)",
+        "Добыча (игровые данные)": "клок шерсти, редкий дроп, трофей",
+        "Резисты/слабости": "Огонь: слабость, Мороз: устойчив, Дух: иммунитет"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Клок шерсти элакинга",
+          "amount": "1-2 (100%)"
+        },
+        {
+          "id": "",
+          "name": "Форма: сложный ключ",
+          "amount": "1 (20%)"
+        },
+        {
+          "id": "",
+          "name": "Трофей: Элакинг",
+          "amount": "1 (10%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_fallen_warrior",
+      "type": "CREATURE",
+      "name": "Павший воин",
+      "imageKey": "Павший_воин.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Нежить Дальнего Севера.",
+      "description": "Павший воин — враждебная нежить в [[biome_deepnorth|Дальнем Севере]]. В игровых данных: HP 750.",
+      "howTo": "",
+      "stats": {
+        "HP": "750",
+        "Опасность": "Высокая",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север",
+        "Добыча (игровые данные)": "огнеледяная/громокровная сущность",
+        "Резисты/слабости": "Дробящий: устойчив, Рубящий: устойчив, Колющий: устойчив, Огонь: устойчив, Яд: иммунитет, Дух: слабость"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Огнеледяная сущность",
+          "amount": "1 (50%)"
+        },
+        {
+          "id": "",
+          "name": "Громокровная сущность",
+          "amount": "1 (50%)"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_gammeltroll",
+      "type": "CREATURE",
+      "name": "Гаммельтролль",
+      "imageKey": "Гаммельтролль.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Мощный тролль Дальнего Севера.",
+      "description": "Гаммельтролль — крупный и очень опасный тролль, обитающий в [[biome_deepnorth|Дальнем Севере]]. По угрозе сравним с троллями других биомов, но встречается в более суровых условиях.",
+      "howTo": "",
+      "stats": {
+        "Опасность": "Очень высокая",
+        "Тип": "Враждебное",
+        "Биом": "Дальний север"
+      },
+      "craft": [],
+      "drops": [
+        {
+          "id": "",
+          "name": "Окаменевшие ткани",
+          "amount": "возможна добыча"
+        },
+        {
+          "id": "",
+          "name": "Замерзшая ветвь",
+          "amount": "возможна добыча"
+        }
+      ],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_hexen",
+      "type": "CREATURE",
+      "name": "Хексен",
+      "imageKey": "Хексен.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Опасная ведьма Дальнего Севера.",
+      "description": "Могущественная ведьма. Какие тайны были ей ведомы? Локация: Дальний север.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Агрессивное",
+        "Биом": "Дальний север",
+        "Слабость": "|уязвим=Горение",
+        "Сопротивление": "|повышенное сопротивление=Лед (эффект)",
+        "Иммунитет": "Отравление Духовный урон Кирка Рубка"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "creature_krigen",
+      "type": "CREATURE",
+      "name": "Криген",
+      "imageKey": "Криген.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Опасный воин Дальнего Севера.",
+      "description": "Бывалый воин. Какие битвы он повидал на своем веку? Локация: Мёркхалла Вторжение йотунов.",
+      "howTo": "",
+      "stats": {
+        "HP": "1300 / 2600 / 3900 (1★/2★/3★)",
+        "Тип": "Агрессивное",
+        "Биом": "Дальний север",
+        "Слабость": "|уязвим=",
+        "Сопротивление": "Колющий",
+        "Иммунитет": "Отравление Духовный урон Кирка Рубка"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_coins",
+      "type": "ITEM",
+      "name": "Монеты",
+      "imageKey": "Монеты.png",
+      "biomeIds": [],
+      "summary": "Валюта для торговли с торговцем.",
+      "description": "Монеты — ценность, которую можно найти в сундуках и сооружениях в разных биомах. Используются для покупки товаров у торговца.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ценность",
+        "Где найти": "Сооружения, руины, сундуки"
+      },
+      "craft": [],
+      "drops": [],
+      "links": []
+    },
+    {
+      "id": "item_ruby",
+      "type": "ITEM",
+      "name": "Рубин",
+      "imageKey": "Рубин.png",
+      "biomeIds": [],
+      "summary": "<color=yellow>Ценное</color>",
+      "description": "<color=yellow>Ценное</color>",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ценность",
+        "Где найти": "Сооружения, руины, сундуки"
+      },
+      "craft": [],
+      "drops": [],
+      "links": []
+    },
+    {
+      "id": "item_amber",
+      "type": "ITEM",
+      "name": "Янтарь",
+      "imageKey": "Янтарь.png",
+      "biomeIds": [],
+      "summary": "Драгоценность из сундуков и руин.",
+      "description": "<color=yellow>Ценное</color>",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ценность",
+        "Где найти": "Сооружения, руины, сундуки"
+      },
+      "craft": [],
+      "drops": [],
+      "links": []
+    },
+    {
+      "id": "item_amber_pearl",
+      "type": "ITEM",
+      "name": "Янтарная жемчужина",
+      "imageKey": "Янтарная_жемчужина.png",
+      "biomeIds": [],
+      "summary": "Редкая драгоценность.",
+      "description": "<color=yellow>Ценное</color>",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ценность",
+        "Где найти": "Сооружения, руины, сундуки"
+      },
+      "craft": [],
+      "drops": [],
+      "links": []
+    },
+    {
+      "id": "item_silver_necklace",
+      "type": "ITEM",
+      "name": "Серебряное колье",
+      "imageKey": "Серебряное_колье.png",
+      "biomeIds": [],
+      "summary": "<color=yellow>Ценное</color>",
+      "description": "Серебряное колье — драгоценность, которую можно найти в сооружениях и сундуках в разных биомах. Используется в основном для продажи торговцу.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Ценность",
+        "Где найти": "Сооружения, руины, сундуки"
+      },
+      "craft": [],
+      "drops": [],
+      "links": []
+    },
+    {
+      "id": "poi_vegvisir",
+      "type": "POI",
+      "name": "Вегвизир",
+      "imageKey": "Вегвизир.png",
+      "biomeIds": [],
+      "summary": "Рунический знак, показывающий местоположение босса.",
+      "description": "Вегвизир — особый рунический знак/камень, который отмечает на карте местоположение алтаря призыва босса. Обычно находится в соответствующем биоме или рядом с ключевыми структурами.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Метка/ориентир"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "poi_runestone"
+      ]
+    },
+    {
+      "id": "item_ice",
+      "type": "ITEM",
+      "name": "Лед",
+      "imageKey": "Лёд.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Ледяной ресурс Дальнего Севера.",
+      "description": "Такой холодный...",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Дальний Север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_snowball",
+      "type": "ITEM",
+      "name": "Снежок",
+      "imageKey": "Снежок.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Снежный ресурс Дальнего Севера.",
+      "description": "Так и хочется его кинуть...",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Дальний Север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_northern_pine_wood",
+      "type": "ITEM",
+      "name": "Древесина северной ели",
+      "imageKey": "Древесина_северной_ели.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Древесина северных елей.",
+      "description": "Прочная древесина, отлично подходит для строительства внушительных залов.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Северные ели на Дальнем Севере"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_lingonberry",
+      "type": "ITEM",
+      "name": "Брусника",
+      "imageKey": "Брусника.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Ягода Дальнего Севера.",
+      "description": "Эти терпкие ягоды могут расти даже в холодном климате.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Еда",
+        "Где найти": "Дальний Север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_curly_kale",
+      "type": "ITEM",
+      "name": "Листья кале",
+      "imageKey": "Листья_кале.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Растение Дальнего Севера.",
+      "description": "Листья кале встречаются на [[biome_deepnorth|Дальнем Севере]] и используются в готовке.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Еда/растение",
+        "Где найти": "Дальний Север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_oat_seeds",
+      "type": "ITEM",
+      "name": "Семена овса",
+      "imageKey": "Семена_овса.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Семена для фермерства на севере.",
+      "description": "Измельчите на мельнице, чтобы получить овсяную крупу, или посадите, чтобы получить больше семян.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Семена",
+        "Где найти": "Дальний Север"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    },
+    {
+      "id": "item_ice_core",
+      "type": "ITEM",
+      "name": "Ледяное ядро",
+      "imageKey": "Ледяное_ядро.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Ресурс из извилистых тоннелей.",
+      "description": "Ужасно холодное на ощупь, наполнено ледяной энергией.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Извилистые тоннели"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth",
+        "poi_winding_tunnels"
+      ]
+    },
+    {
+      "id": "item_glowing_larva",
+      "type": "ITEM",
+      "name": "Светящаяся личинка",
+      "imageKey": "Светящаяся_личинка.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Ресурс из извилистых тоннелей.",
+      "description": "Скользкая, но весьма приятная.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Материал",
+        "Где найти": "Извилистые тоннели"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth",
+        "poi_winding_tunnels"
+      ]
+    },
+    {
+      "id": "poi_winding_tunnels",
+      "type": "POI",
+      "name": "Извилистые тоннели",
+      "imageKey": "Извилистые_тоннели.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Подземная локация Дальнего Севера.",
+      "description": "Извилистые тоннели — подземная локация в [[biome_deepnorth|Дальнем Севере]]. Здесь можно найти [[item_ice_core|ледяные ядра]] и [[item_glowing_larva|светящихся личинок]].",
+      "howTo": "",
+      "stats": {
+        "Тип": "Подземелье",
+        "Опасность": "Высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth",
+        "item_ice_core",
+        "item_glowing_larva"
+      ]
+    },
+    {
+      "id": "poi_morkhalla",
+      "type": "POI",
+      "name": "Мёркхалла",
+      "imageKey": "Мёркхалла.png",
+      "biomeIds": [
+        "biome_deepnorth"
+      ],
+      "summary": "Глубокое подземелье Дальнего Севера.",
+      "description": "Мёркхалла — глубокое подземелье (данж) в [[biome_deepnorth|Дальнем Севере]]. Это опасная локация для исследования в условиях севера.",
+      "howTo": "",
+      "stats": {
+        "Тип": "Подземелье/данж",
+        "Опасность": "Очень высокая"
+      },
+      "craft": [],
+      "drops": [],
+      "links": [
+        "biome_deepnorth"
+      ]
+    }
+  ]
+}

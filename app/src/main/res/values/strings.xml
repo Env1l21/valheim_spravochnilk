@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Valheim Справочник</string>
+    <string name="main_title">Valheim</string>
+    <string name="main_subtitle">Справочник викинга</string>
+    <string name="menu_search">Поиск по названию</string>
+    <string name="menu_biomes">Биомы</string>
+    <string name="menu_categories">Категории</string>
+    <string name="menu_favorites">Избранное</string>
+    <string name="menu_random">Страница дня</string>
+    <string name="search_hint">Введите название...</string>
+    <string name="search_empty">Ничего не найдено</string>
+    <string name="favorites_empty">Вы ещё не добавили страницы в избранное</string>
+    <string name="section_description">Описание</string>
+    <string name="section_howto">Как получить / найти / призвать</string>
+    <string name="section_stats">Характеристики</string>
+    <string name="section_craft">Крафт / ресурсы</string>
+    <string name="section_drops">Добыча / награда</string>
+    <string name="section_links">Связанные страницы</string>
+    <string name="section_biome_entries">В этом биоме</string>
+    <string name="open_biome_items">Предметы</string>
+    <string name="open_biome_creatures">Существа</string>
+    <string name="open_biome_poi">Точки интереса</string>
+    <string name="open_biome_boss">Босс</string>
+    <string name="add_to_favorites">В избранное</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+    <string name="category_biomes">Биомы</string>
+    <string name="category_items">Предметы</string>
+    <string name="category_creatures">Существа</string>
+    <string name="category_bosses">Боссы</string>
+    <string name="category_poi">Точки интереса</string>
+    <string name="type_biome">Биом</string>
+    <string name="type_item">Предмет</string>
+    <string name="type_creature">Существо</string>
+    <string name="type_boss">Босс</string>
+    <string name="type_poi">Точка интереса</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme">Тёмная тема</string>
+    <string name="settings_theme_desc">Переключение между тёмной и светлой темой</string>
+    <string name="settings_text_size">Размер текста в статьях</string>
+    <string name="settings_text_small">Маленький (12)</string>
+    <string name="settings_text_medium">Средний (14)</string>
+    <string name="settings_text_large">Большой (16)</string>
+    <string name="settings_show_images">Показывать изображения</string>
+    <string name="settings_show_images_desc">Отображать картинки на страницах статей</string>
+    <string name="settings_random_start">Случайная страница при запуске</string>
+    <string name="settings_random_start_desc">Открывать случайную статью при старте приложения</string>
+
+    <!-- Main -->
+    <string name="main_signed_in">Вы вошли как %1$s</string>
+    <string name="main_guest">Гостевой режим</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Вход в справочник</string>
+    <string name="auth_login_hint">Логин</string>
+    <string name="auth_password_hint">Пароль</string>
+    <string name="auth_sign_in">Войти</string>
+    <string name="auth_register">Регистрация</string>
+    <string name="auth_guest">Продолжить как гость</string>
+    <string name="auth_forgot">Забыли пароль?</string>
+    <string name="auth_guest_hint">Гостю доступен весь справочник. Заметки — только после входа.</string>
+    <string name="auth_register_title">Регистрация</string>
+    <string name="auth_login_rules">Логин (латиница, цифры, _)</string>
+    <string name="auth_password_rules">Пароль (от 6 символов, буквы и цифры)</string>
+    <string name="auth_password_repeat">Повторите пароль</string>
+    <string name="auth_recovery_hint">Кодовое слово</string>
+    <string name="auth_recovery_desc">Кодовое слово понадобится, если вы забудете пароль. Запомните его.</string>
+    <string name="auth_create_account">Создать аккаунт</string>
+    <string name="auth_welcome">Добро пожаловать в Вальхейм!</string>
+    <string name="auth_forgot_title">Восстановление пароля</string>
+    <string name="auth_forgot_desc">Введите логин и кодовое слово, указанное при регистрации, затем задайте новый пароль.</string>
+    <string name="auth_new_password">Новый пароль</string>
+    <string name="auth_reset">Сменить пароль</string>
+    <string name="auth_sign_in_or_register">Войти или зарегистрироваться</string>
+
+    <!-- Notes -->
+    <string name="notes_title">Мои заметки</string>
+    <string name="notes_guest">Заметки доступны только зарегистрированным пользователям. Войдите, чтобы вести записи о походах, находках и боссах.</string>
+    <string name="notes_search_hint">Поиск по заметкам…</string>
+    <string name="notes_empty">Заметок пока нет. Нажмите «Новая заметка».</string>
+    <string name="notes_add">Новая заметка</string>
+    <string name="notes_export">Экспорт</string>
+    <string name="notes_exported">Заметки сохранены в файл</string>
+    <string name="notes_export_empty">Нет заметок для экспорта</string>
+    <string name="note_new">Новая заметка</string>
+    <string name="note_edit">Заметка</string>
+    <string name="note_title_hint">Заголовок</string>
+    <string name="note_body_hint">Текст заметки</string>
+    <string name="note_entry_hint">Статья справочника (необязательно)</string>
+    <string name="note_open_entry">Открыть статью «%1$s» →</string>
+    <string name="note_photo">Фото</string>
+    <string name="note_from_gallery">Из галереи</string>
+    <string name="note_from_camera">Камера</string>
+    <string name="note_remove_photo">Убрать фото</string>
+    <string name="note_no_camera">Не найдено приложение камеры</string>
+    <string name="note_reminder">Напоминание</string>
+    <string name="note_reminder_none">Не установлено</string>
+    <string name="note_reminder_set">Выбрать время</string>
+    <string name="note_reminder_clear">Убрать</string>
+    <string name="note_save">Сохранить</string>
+    <string name="note_delete">Удалить</string>
+    <string name="note_delete_confirm">Удалить заметку? Это действие нельзя отменить.</string>
+    <string name="detail_add_note">Заметка к статье</string>
+
+    <!-- Lists -->
+    <string name="sort_label">Сортировка:</string>
+    <string name="list_filter_hint">Фильтр по названию…</string>
+    <string name="list_count">%1$d из %2$d</string>
+
+    <!-- Wiki -->
+    <string name="wiki_title">Новое на вики</string>
+    <string name="wiki_refresh">Обновить</string>
+    <string name="wiki_fresh">Загружено с вики: %1$s</string>
+    <string name="wiki_cached">Нет сети — показаны сохранённые данные от %1$s</string>
+    <string name="wiki_in_guide">есть в справочнике</string>
+    <string name="wiki_no_comment">Без описания правки</string>
+
+    <!-- Settings -->
+    <string name="settings_profile">Профиль</string>
+    <string name="settings_profile_user">Вы вошли как %1$s</string>
+    <string name="settings_profile_guest">Гостевой режим: заметки недоступны</string>
+    <string name="settings_logout">Выйти из аккаунта</string>
+    <string name="settings_daily">Статья дня</string>
+    <string name="settings_daily_desc">Каждый день в 10:00 присылать уведомление со случайной статьёй</string>
+    <string name="notifications_denied">Без разрешения уведомления не будут показываться</string>
+    <string name="error_generic">Ошибка: %1$s</string>
+    <string name="settings_source">Источник текстов и изображений: Valheim Wiki (ru.valheim.weirdgloop.org), CC BY-NC-SA 3.0.\nValheim © Iron Gate AB. Учебный некоммерческий проект.</string>
+</resources>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- From anywhere (settings "sign out", notes for guests) back to the login screen, clearing the stack -->
+    <action
+        android:id="@+id/action_global_login"
+        app:destination="@id/loginFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <!-- ===== Auth ===== -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.valheim_tutorial.ui.auth.LoginFragment"
+        android:label="">
+        <action android:id="@+id/action_login_to_register" app:destination="@id/registerFragment" />
+        <action android:id="@+id/action_login_to_forgot" app:destination="@id/forgotPasswordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.valheim_tutorial.ui.auth.RegisterFragment"
+        android:label="" />
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.example.valheim_tutorial.ui.auth.ForgotPasswordFragment"
+        android:label="" />
+
+    <!-- ===== Guide ===== -->
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.valheim_tutorial.ui.main.MainFragment"
+        android:label="">
+        <action android:id="@+id/action_main_to_search" app:destination="@id/searchFragment" />
+        <action android:id="@+id/action_main_to_categories" app:destination="@id/categoriesFragment" />
+        <action android:id="@+id/action_main_to_biomes" app:destination="@id/biomesFragment" />
+        <action android:id="@+id/action_main_to_favorites" app:destination="@id/favoritesFragment" />
+        <action android:id="@+id/action_main_to_detail" app:destination="@id/detailFragment" />
+        <action android:id="@+id/action_main_to_settings" app:destination="@id/settingsFragment" />
+        <action android:id="@+id/action_main_to_notes" app:destination="@id/notesFragment" />
+        <action android:id="@+id/action_main_to_wiki" app:destination="@id/wikiChangesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.valheim_tutorial.ui.search.SearchFragment"
+        android:label="@string/menu_search">
+        <action android:id="@+id/action_search_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.example.valheim_tutorial.ui.categories.CategoriesFragment"
+        android:label="@string/menu_categories">
+        <action android:id="@+id/action_categories_to_entryList" app:destination="@id/entryListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/biomesFragment"
+        android:name="com.example.valheim_tutorial.ui.biomes.BiomesFragment"
+        android:label="@string/menu_biomes">
+        <action android:id="@+id/action_biomes_to_biomeDetail" app:destination="@id/biomeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/biomeDetailFragment"
+        android:name="com.example.valheim_tutorial.ui.biomes.BiomeDetailFragment"
+        android:label="@string/type_biome">
+        <argument android:name="entryId" app:argType="string" />
+        <action android:id="@+id/action_biomeDetail_to_entryList" app:destination="@id/entryListFragment" />
+        <action android:id="@+id/action_biomeDetail_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/entryListFragment"
+        android:name="com.example.valheim_tutorial.ui.list.EntryListFragment"
+        android:label="@string/menu_categories">
+        <argument android:name="category" app:argType="string" />
+        <argument android:name="biomeId" app:argType="string" app:nullable="true" android:defaultValue="@null" />
+        <argument android:name="title" app:argType="string" android:defaultValue="" />
+        <action android:id="@+id/action_entryList_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.valheim_tutorial.ui.detail.DetailFragment"
+        android:label="">
+        <argument android:name="entryId" app:argType="string" />
+        <action android:id="@+id/action_detail_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.valheim_tutorial.ui.favorites.FavoritesFragment"
+        android:label="@string/menu_favorites">
+        <action android:id="@+id/action_favorites_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.valheim_tutorial.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings" />
+
+    <!-- ===== Notes (CRUD) ===== -->
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.example.valheim_tutorial.ui.notes.NotesFragment"
+        android:label="@string/notes_title">
+        <action android:id="@+id/action_notes_to_edit" app:destination="@id/noteEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/noteEditFragment"
+        android:name="com.example.valheim_tutorial.ui.notes.NoteEditFragment"
+        android:label="">
+        <argument android:name="noteId" app:argType="long" android:defaultValue="0L" />
+        <argument android:name="entryId" app:argType="string" app:nullable="true" android:defaultValue="@null" />
+    </fragment>
+
+    <!-- ===== Wiki API ===== -->
+    <fragment
+        android:id="@+id/wikiChangesFragment"
+        android:name="com.example.valheim_tutorial.ui.wiki.WikiChangesFragment"
+        android:label="@string/wiki_title" />
+
+</navigation>

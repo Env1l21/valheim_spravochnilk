@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/valheim_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:contentDescription="@null"
+            android:src="@mipmap/ic_launcher" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="serif"
+            android:text="@string/main_title"
+            android:textColor="@color/valheim_accent"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="serif"
+            android:text="@string/auth_login_title"
+            android:textColor="@color/valheim_text_secondary"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/inputLogin"
+            style="@style/ValheimInput"
+            android:autofillHints="username"
+            android:hint="@string/auth_login_hint"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/inputPassword"
+            style="@style/ValheimInput"
+            android:autofillHints="password"
+            android:hint="@string/auth_password_hint"
+            android:imeOptions="actionDone"
+            android:inputType="textPassword" />
+
+        <TextView
+            android:id="@+id/errorText"
+            style="@style/ValheimError" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogin"
+            style="@style/ValheimButton"
+            android:text="@string/auth_sign_in"
+            android:textColor="@color/valheim_accent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRegister"
+            style="@style/ValheimButton"
+            android:text="@string/auth_register" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGuest"
+            style="@style/ValheimButton"
+            android:text="@string/auth_guest" />
+
+        <TextView
+            android:id="@+id/btnForgot"
+            style="@style/ValheimLinkButton"
+            android:text="@string/auth_forgot" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="@string/auth_guest_hint"
+            android:textColor="@color/valheim_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

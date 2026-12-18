@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/valheim_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/screenTitle"
+            style="@style/ValheimScreenTitle"
+            android:text="@string/note_new" />
+
+        <EditText
+            android:id="@+id/inputTitle"
+            style="@style/ValheimInput"
+            android:layout_marginTop="0dp"
+            android:hint="@string/note_title_hint"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:maxLength="80" />
+
+        <EditText
+            android:id="@+id/inputBody"
+            style="@style/ValheimInput"
+            android:gravity="top"
+            android:hint="@string/note_body_hint"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="4" />
+
+        <AutoCompleteTextView
+            android:id="@+id/inputEntry"
+            style="@style/ValheimInput"
+            android:completionThreshold="1"
+            android:hint="@string/note_entry_hint"
+            android:inputType="text" />
+
+        <TextView
+            android:id="@+id/openEntry"
+            style="@style/ValheimLinkButton"
+            android:visibility="gone" />
+
+        <!-- Photo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_valheim_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:text="@string/note_photo"
+                android:textColor="@color/valheim_accent"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/photoPreview"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:contentDescription="@string/note_photo"
+                android:scaleType="centerCrop"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnGallery"
+                    style="@style/ValheimButton"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/note_from_gallery" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCamera"
+                    style="@style/ValheimButton"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/note_from_camera" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnRemovePhoto"
+                style="@style/ValheimLinkButton"
+                android:text="@string/note_remove_photo"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Reminder -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_valheim_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:text="@string/note_reminder"
+                android:textColor="@color/valheim_accent"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/reminderText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="serif"
+                android:text="@string/note_reminder_none"
+                android:textColor="@color/valheim_text"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnReminder"
+                    style="@style/ValheimButton"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/note_reminder_set" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnClearReminder"
+                    style="@style/ValheimButton"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/note_reminder_clear" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/errorText"
+            style="@style/ValheimError" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSave"
+            style="@style/ValheimButton"
+            android:layout_marginTop="16dp"
+            android:text="@string/note_save"
+            android:textColor="@color/valheim_accent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDelete"
+            style="@style/ValheimButton"
+            android:layout_marginBottom="24dp"
+            android:text="@string/note_delete"
+            android:textColor="#E25B45"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

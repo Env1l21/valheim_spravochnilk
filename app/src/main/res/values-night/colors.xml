@@ -1,0 +1,15 @@
+<resources>
+    <color name="valheim_bg">#1E1B18</color>
+    <color name="valheim_bg_secondary">#2B2621</color>
+    <color name="valheim_card">#332D27</color>
+    <color name="valheim_card_stroke">#5A4A34</color>
+    <color name="valheim_text">#F3E9D2</color>
+    <color name="valheim_text_secondary">#C8BBA3</color>
+    <color name="valheim_accent">#D4A04A</color>
+    <color name="valheim_accent_light">#E8C36A</color>
+    <color name="valheim_button">#3A2F22</color>
+    <color name="valheim_button_pressed">#4A3B2A</color>
+    <color name="valheim_divider">#5A4A34</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
